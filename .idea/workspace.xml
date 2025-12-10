@@ -1,9 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
     <list default="true" id="ddda4661-7a6b-4534-9f67-e26f369290e0" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/2025/d9p2.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/2025/d8.py" beforeDir="false" />
+      <change afterPath="$PROJECT_DIR$/2025/d10p1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -31,6 +34,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.d10p2.executor": "Run",
     "Python.d8.executor": "Run",
     "Python.d8p2.executor": "Run",
     "Python.d9p2.executor": "Run",
@@ -56,5 +60,12 @@
       <updated>1765304490332</updated>
     </task>
     <servers />
+  </component>
+  <component name="XDebuggerManager">
+    <watches-manager>
+      <configuration name="PythonConfigurationType">
+        <watch expression="test" />
+      </configuration>
+    </watches-manager>
   </component>
 </project>
